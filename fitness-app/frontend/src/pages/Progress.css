@@ -1,0 +1,14 @@
+.days-selector { display: flex; gap: 6px; }
+.days-btn {
+  padding: 8px 16px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--card2); color: var(--text2); font-size: 0.85rem; font-weight: 600;
+  cursor: pointer; transition: all 0.2s;
+}
+.days-btn.active { background: rgba(0,229,160,0.15); color: var(--accent); border-color: var(--accent); }
+.days-btn:hover:not(.active) { background: var(--bg3); }
+
+.no-actual-note {
+  margin-top: 16px; padding: 12px 16px;
+  background: rgba(255,209,102,0.08); border: 1px solid rgba(255,209,102,0.2);
+  border-radius: 10px; color: var(--accent4); font-size: 0.88rem;
+}
